@@ -19,7 +19,7 @@ variable "my_ip" {
 variable "ami_id" {
   description = "Amazon Linux 2023 (x86_64) AMI in us-east-1, pinned so plans stay stable"
   type        = string
-  default = "ami-000d209a4fc9822c4"
+  default     = "ami-000d209a4fc9822c4"
 }
 
 variable "instance_type" {
