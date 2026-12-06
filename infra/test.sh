@@ -3,7 +3,7 @@
 # Usage: ./test.sh [url]   (defaults to the Terraform app_url output)
 
 URL="${1:-$(terraform output -raw app_url)}"
-TRIES=20
+TRIES=36
 WAIT=10
 
 for i in $(seq 1 "$TRIES"); do
